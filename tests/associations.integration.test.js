@@ -1,5 +1,6 @@
 require('./test.init');
 
+
 const { User, Category, Product, Order, OrderItem } = require('../src/models');
 
 describe('Связи и выборки', () => {
